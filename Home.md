@@ -22,7 +22,7 @@ Now, in config/local_env_for_oauth.yml, change the OAUTH_TOKEN and OAUTH_SECRET 
 ## CREATE A USER IN THE LOCAL OAUTH PROVIDER REPOSITORY YOU DOWNLOADED
 
 The way I have the OAuth provider setup is that you must sign in as an authorized user so you can see the test setup working. You can create a dummy user by running the seeds file with
-rake db:seed
+`rake db:seed`
 .
 
 Next, navigate to http://localhost:3000/users/sign_in and sign in with "admin@yahoo.com" with the password of "12345679".
@@ -35,3 +35,5 @@ oauth client application authorization](http://www.binarywebpark.com/wp-content/
 **If you click “Authorize”, you should see something like the below in your browser:**
 
 ![oauth_provider_client_success](http://www.binarywebpark.com/wp-content/uploads/2016/10/oauth_provider_client_success-1024x509.png)
+
+[Guide full test provider](http://www.binarywebpark.com/oauth-client-application-testing-rails/)
